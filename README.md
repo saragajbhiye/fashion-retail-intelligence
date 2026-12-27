@@ -1,5 +1,7 @@
-# Maison Metrics — Fashion Retail Intelligence
+# Maison Metrics — Fashion Retail Intelligence  
 
+  [**View Live Maison Metrics Dashboard**](https://fashion-retail-intelligence-zstzqekxdg9u3397xshl2x.streamlit.app/)
+  
 An interactive fashion retail analytics dashboard built with Python, SQL, Streamlit, and Plotly to explore sales performance and support business decisions.
 
 ## Project Overview
